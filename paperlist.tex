@@ -12,7 +12,7 @@
 % fontspec 在 tex4ht(make4ht)的 HTML 构建下不会被加载,\setmainfont 会未定义,
 % 故字体设置放在 PDF 路径内
 \ifdefined\HCode\else
-  \setmainfont{Caladea}
+  \setmainfont{TeX Gyre Pagella}
   %\setmainfont{TeX Gyre Termes}  % Times 克隆,即参考 PDF 里的 Nimbus Roman
 \fi
 \usepackage[backend=biber, style=numeric, sorting=none, maxbibnames=99,
@@ -83,6 +83,10 @@
     \item \cite{sun2024learning,zhang2025testtime}, Test time training
     \item \cite{kotar2025world}, PSI,RSI in 2025 (wtf??)
 \end{itemize}
+\section{3D}
+\begin{itemize}
+    \item \cite{li2026magician}, shout out to computer graphics (or a test-time search stuff)
+\end{itemize}
 \section{World Model}
 \subsection{JEPAs}
 Training object is (likely) representations, and use CEM to MPC.
@@ -92,7 +96,9 @@ Training object is (likely) representations, and use CEM to MPC.
     \item DINO-WM \cite{zhou2024dinowm}
     \item \cite{zhang2026hierarchical}, Hierarchical planning 
     \item \cite{ren2026content}, Regulaization stuff
-    \item \cite{sun2026sadl}, Anti-Collpase Regulaization stuff
+    \item \cite{sun2026sadl}, Anti-Collpase Regulaization stuff. \textcolor{red}{King of Representation}!
+    \item \cite{cai2026resjepa}, Resiudal update stuff
+    \item \cite{pinon2026lememoire}, Memory stuff
 \end{itemize}
 \subsection{latent representations}
 I think that JEPA also helps for building a 'good' representations of model prediction. Here are works that focusing on training the encoder instead of just next-step prediction.
@@ -127,6 +133,7 @@ Goal conditioned. Workflow: Goal conditioned Video prediction -> action decoding
     \item \cite{huang2026nano}, good pipeline on WM
     \item \cite{liu2026reasoning,hu2025arc},  ARC-AGI (idk where to put it)
     \item \cite{vafa2025what}, Probe to find whether WM can find the original laws(e.g.,gravity)
+    \item \cite{wu2026world}, World Turing Machine. thx Yufan, Mingrui!
 \end{itemize}
 \section{Loop}
 \begin{itemize}
